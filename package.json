@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "@brownsugar/eslint-config": "^3.3.0",
-    "@nuxt/devtools": "^3.2.2",
+    "@nuxt/devtools": "^3.3.1",
     "@types/markdown-it": "^14.1.2",
     "@types/node": "^24.11.0",
     "eslint": "^10.0.2",
@@ -21,7 +21,7 @@
   "dependencies": {
     "@primer/css": "^21.5.1",
     "@primer/view-components": "^0.51.0",
-    "markdown-it": "^14.1.1"
+    "markdown-it": "^14.3.3"
   },
   "engines": {
     "node": "^24"
